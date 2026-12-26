@@ -147,7 +147,7 @@ mission:     Democratizing startup knowledge and building products that matter
 | [**☕ Code Capital & Coffee**](https://codecapitalcoffee.com) | Startup knowledge hub — founder stories, playbooks, tools | **55,000+** | React · TypeScript · Node.js · PostgreSQL · Drizzle |
 | [**🚗 RYDIN**](https://rydin.vercel.app) | Campus ride-sharing & travel coordination platform | **5,000+** | React · TypeScript · Supabase · Firebase · Docker |
 | [**🎓 CampusMatrix**](https://campusmatrix.vercel.app) | Digital campus platform — timetable, attendance, grades | **3,000+** | Next.js 15 · React 19 · MongoDB · PWA |
-| [**⚖️ Legal-Link**](https://github.com/prithishmisra23/Legal-Link) | AI-assisted lawyer matching & consultation platform | MVP Live | Next.js 16 · Supabase · Razorpay · Groq AI |
+| **⚖️ Legal-Link** | AI-assisted lawyer matching & consultation platform | MVP Live | Next.js 16 · Supabase · Razorpay · Groq AI |
 | [**🧠 Quizito**](https://github.com/prithishmisra23/quizito) | AI real-time multiplayer quiz with LLM generation | Live | React · Node.js · Socket.io · MongoDB · Python AI |
 
 ---
@@ -160,44 +160,48 @@ mission:     Democratizing startup knowledge and building products that matter
 | Project | Description | Stack |
 |:--------|:------------|:------|
 | [**FinSage AI**](https://github.com/prithishmisra23/finnsage) | AI financial dashboard — net worth, portfolio, Gemini advisor | React · TypeScript · Supabase · Gemini AI · Recharts |
-| [**MarketPulse**](https://github.com/prithishmisra23) | Real-time stock insights with custom alerts & watchlists | Python · React · Firebase |
-| [**Portfolio Backtester**](https://github.com/prithishmisra23) | Strategy testing framework with performance analytics | Python · Pandas · Plotly |
+| **MarketPulse** | Real-time stock insights with custom alerts & watchlists | Python · React · Firebase |
+| **Portfolio Backtester** | Strategy testing framework with performance analytics | Python · Pandas · Plotly |
 | [**SpendTime**](https://github.com/prithishmisra23/expense-tracker) | Full-stack expense tracker with category filtering | React · TypeScript · Supabase · TailwindCSS |
 | [**Mini-CRM Lead Manager**](https://github.com/prithishmisra23/Mini-CRM-Lead-Manager-) | Sales pipeline for freelancers and agencies | React 19 · Node.js · Express 5 · MongoDB |
-| [**AI Finance Brief**](https://github.com/prithishmisra23) | Automated daily market news summarizer with sentiment analysis | Python · NLP · API Integration |
+| **AI Finance Brief** | Automated daily market news summarizer with sentiment analysis | Python · NLP · API Integration |
 
 </details>
 
 <details>
-<summary><b>🤖 AI & Machine Learning (7 projects)</b></summary>
+<summary><b>🤖 AI & Machine Learning (8 projects)</b></summary>
 
 | Project | Description | Stack |
 |:--------|:------------|:------|
 | [**Stelsion**](https://github.com/prithishmisra23/stelsion) | AI exoplanet detection — 1D CNN + Attention + XAI (Grad-CAM) on Kepler/TESS | PyTorch · FastAPI · React · Docker |
 | [**Air Quality Forecast App**](https://github.com/prithishmisra23) | Real-time AQI + Random Forest ML forecasting for Indian cities | Streamlit · Flask · scikit-learn · Plotly |
-| [**Saarthi AI**](https://github.com/prithishmisra23/SaarthiAI) | Government scheme recommender + NLP chatbot in 12 Indian languages | React · Python · Flask · scikit-learn |
-| [**OpenAstro**](https://github.com/prithishmisra23/OpenAstro) | Vedic astrology ML engine — Yoga/Dosha/Dasha + Knowledge Graph | FastAPI · Python · Next.js · NetworkX · Pandas |
+| [**Saarthi AI**](https://github.com/prithishmisra23/saarthiai) | Government scheme recommender + NLP chatbot in 12 Indian languages | React · Python · Flask · scikit-learn |
+| **OpenAstro** | Vedic astrology ML engine — Yoga/Dosha/Dasha + Knowledge Graph | FastAPI · Python · Next.js · NetworkX · Pandas |
 | [**Mess Analysis**](https://github.com/prithishmisra23/mess-analysis) | Cafeteria wait-time prediction via Linear Regression + EDA | Python · Pandas · scikit-learn · Seaborn |
 | [**Cricket Predictor**](https://github.com/prithishmisra23/Cricket-Predictor) | ELO ranking, head-to-head stats, ball-by-ball simulation | React 19 · TypeScript · Recharts |
-| [**Trend Engine**](https://github.com/prithishmisra23/Trend-Posting-Automated) | AI content syndication — RSS + GPT-4o + social dispatch | n8n · OpenAI · REST Webhooks |
+| [**EchoFrame**](https://github.com/prithishmisra23/EchoFrame) | Multi-agent voice AI orchestration for live events and podcasts | Next.js · TypeScript · Supabase · Bolna Voice AI · Sarvam AI |
+| **Trend Engine** | AI content syndication — RSS + GPT-4o + social dispatch | n8n · OpenAI · REST Webhooks |
 
 </details>
 
 <details>
-<summary><b>🌐 Full-Stack Web Applications (10 projects)</b></summary>
+<summary><b>🌐 Full-Stack Web Applications (13 projects)</b></summary>
 
 | Project | Description | Stack |
 |:--------|:------------|:------|
-| [**TECHTONICS EventOS**](https://github.com/prithishmisra23/team-techtonics) | Enterprise event management — ticketing, CRM, AI proposal builder, GSAP animations | Next.js 15 · TypeScript · Supabase · MongoDB |
+| [**TECHTONICS EventOS**](https://github.com/prithishmisra23/techtonics-events) | Enterprise event management — ticketing, CRM, AI proposal builder, GSAP animations | Next.js 15 · TypeScript · Supabase · MongoDB |
 | [**eLoktantra**](https://github.com/prithishmisra23/eloktantra) | Civic-tech digital voting — tokenized votes, manifesto comparison, blockchain audit | Next.js · TypeScript · Supabase · Turborepo |
 | [**AiNTERN**](https://ainternnn.netlify.app) | PM Internship Scheme portal — role-based auth, real-time tracking | HTML · CSS · JS · Firebase · Firestore |
-| [**Shriram Journey**](https://github.com/prithishmisra23/Shriramjourney.com) | 50+ pilgrimage sites, 3D AR temple viewer, AI chatbot | React · TypeScript · Three.js · Leaflet.js |
-| [**Sattvik Festivals**](https://github.com/prithishmisra23/sattvik-festivals) | Sattvik cuisine platform with festival calendar & recipe vault | HTML5 · CSS3 · Vanilla JS · Glassmorphism |
+| [**Shriram Journey**](https://github.com/prithishmisra23/shriramjourney) | 50+ pilgrimage sites, 3D AR temple viewer, AI chatbot | React · TypeScript · Three.js · Leaflet.js |
+| **Sattvik Festivals** | Sattvik cuisine platform with festival calendar & recipe vault | HTML5 · CSS3 · Vanilla JS · Glassmorphism |
 | [**TFB Evaluation Portal**](https://github.com/prithishmisra23/event_evaluation_portal) | Cyberpunk-themed real-time hackathon judging platform | React 19 · Vite · Supabase |
 | [**Grand Line (IEEE)**](https://github.com/prithishmisra23/Ieee_onepiece) | One Piece-themed IEEE event platform with Framer animations | Next.js 16 · React 19 · TypeScript · TailwindCSS 4 |
-| [**Foot Heroes**](https://github.com/prithishmisra23/Footheroes) | Grassroots football identity — career tracking, scout discovery, Llama 3.3 AI | Next.js 14 · TypeScript · Supabase · Redis |
+| [**Foot Heroes**](https://github.com/prithishmisra23/Footheroes-Website) | Grassroots football identity — career tracking, scout discovery, Llama 3.3 AI | Next.js 14 · TypeScript · Supabase · Redis |
 | [**Dociwo (FreelancerOS)**](https://github.com/prithishmisra23/Dociwo) | Freelancer business OS — AI proposals, invoicing, Razorpay | Next.js 14 · TypeScript · Supabase · Redis |
 | [**LexOS**](https://github.com/prithishmisra23/LexOS) | CA/CS compliance platform — statutory deadlines, AI contract analysis | Next.js 14 · TypeScript · Supabase · Zod · Resend |
+| [**CertStack**](https://github.com/prithishmisra23/Certificate-Management-System) | Bulk certificate generation, issuance and verification engine | React 19 · TypeScript · TailwindCSS |
+| [**Open-Aid**](https://github.com/prithishmisra23/Open-Aid) | Humanitarian aid platform — disaster relief, volunteering and blood drives | React 19 · TypeScript · TailwindCSS |
+| [**YC India Launchpad**](https://github.com/prithishmisra23/YcIndia) | Startup launchpad connecting Indian founders with capital and community | React 19 · TypeScript · Vite |
 
 </details>
 
@@ -206,25 +210,28 @@ mission:     Democratizing startup knowledge and building products that matter
 
 | Project | Description | Stack |
 |:--------|:------------|:------|
-| [**Notes Management API**](https://github.com/prithishmisra23/Notes-Management-API) | Production REST API — RBAC, JWT, rate-limiting, Swagger UI | Node.js · Express.js · PostgreSQL |
-| [**SRM API Verifier**](https://github.com/prithishmisra23/SRM-API-Verifier) | Student credential verification microservice — DOM parsing, Redis cache | Node.js · Express · Cheerio · Redis · Supabase |
+| [**Notes Management API**](https://github.com/prithishmisra23/notes-management) | Production REST API — RBAC, JWT, rate-limiting, Swagger UI | Node.js · Express.js · PostgreSQL |
+| **SRM API Verifier** | Student credential verification microservice — DOM parsing, Redis cache | Node.js · Express · Cheerio · Redis · Supabase |
 | [**Devault Java IDE**](https://github.com/prithishmisra23/Devault-Java-IDE) | Lightweight Java IDE — syntax highlighting, one-click compile/run | Java · Swing · RSyntaxTextArea · Maven |
 | [**C++ Online Compiler**](https://github.com/prithishmisra23/cpp-online-compiler) | Cloud C++ execution — secure sandboxing, custom stdin | Python · Streamlit · GNU C++ · Subprocess |
-| [**Opportunity Radar India**](https://github.com/prithishmisra23/Opportunity-Radar-India-) | Auto job discovery — scoring, dedup, Telegram instant alerts | Node.js · Axios · Telegram Bot API |
-| [**NeuroCode**](https://github.com/prithishmisra23/NeuroCode) | VS Code extension — cyclomatic complexity, dependency graph, AI refactoring | TypeScript · VS Code Extension API · LLM |
+| **Opportunity Radar India** | Auto job discovery — scoring, dedup, Telegram instant alerts | Node.js · Axios · Telegram Bot API |
+| **NeuroCode** | VS Code extension — cyclomatic complexity, dependency graph, AI refactoring | TypeScript · VS Code Extension API · LLM |
 
 </details>
 
 <details>
-<summary><b>📱 Mobile, 3D & Specialized (5 projects)</b></summary>
+<summary><b>📱 Mobile, 3D & Specialized (8 projects)</b></summary>
 
 | Project | Description | Stack |
 |:--------|:------------|:------|
 | [**NearLink**](https://github.com/prithishmisra23/NearLink) | Offline-first P2P mesh messaging — proximity radar, encrypted local comms | React Native · Expo · TypeScript |
-| [**DigiLens**](https://github.com/prithishmisra23/eyeside_check) | Browser-based vision assessment — contrast sensitivity, historical scoring | Ruby on Rails · PostgreSQL · Vanilla JS |
-| [**Virtual Lab: Semiconductor Physics**](https://github.com/prithishmisra23/Virtual-Lab-Semiconductor-) | 60FPS crystal lattice 3D simulation, live V-I curve charting | React · Three.js · React Three Fiber · Chart.js |
+| [**DigiLens**](https://github.com/prithishmisra23/eyesight_check) | Browser-based vision assessment — contrast sensitivity, historical scoring | Ruby on Rails · PostgreSQL · Vanilla JS |
+| [**Virtual Lab: Semiconductor Physics**](https://github.com/prithishmisra23/virtual_lab_semiconductor) | 60FPS crystal lattice 3D simulation, live V-I curve charting | React · Three.js · React Three Fiber · Chart.js |
 | [**Multi-Modal Route Planner**](https://github.com/prithishmisra23/Multi-Modal-Route-Planner-Using-C-) | Dijkstra-based transport optimization — bus/train/flight | C++17 · STL · Graph Algorithms · OOP |
 | [**FlipAI**](https://github.com/prithishmisra23/FlipAI) | Social AI platform — streaming LLM interactions, public feed, leaderboards | React 19 · TypeScript · SSE · TailwindCSS |
+| [**MatchDay Manager**](https://github.com/prithishmisra23/matchday-ui) | Football scoreboard + tactics board desktop app with live stats and SQLite history | Python · Tkinter · SQLite |
+| [**LeetCode Solutions**](https://github.com/prithishmisra23/leetcode) | My LeetCode solutions, organised problem by problem | DSA · Algorithms |
+| [**OFF/BEAT — Ye Karta Hai?**](https://github.com/prithishmisra23/off-beatyekrtahai) | Independent C³ investigation page on Aman Gupta's OFF/BEAT | HTML · CSS · JavaScript |
 
 </details>
 
@@ -293,8 +300,36 @@ mission:     Democratizing startup knowledge and building products that matter
 
 ---
 
-📊 GitHub Stats
-<div align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=prithishmisra23&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" /> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prithishmisra23&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" /> </div> <div align="center"> <img width="70%" src="https://streak-stats.demolab.com/?user=prithishmisra23&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" /> </div> <div align="center"> <img src="https://github-profile-trophy.vercel.app/?username=prithishmisra23&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" /> </div> <div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=prithishmisra23&theme=tokyo-night&hide_border=true&area=true" width="95%"/> </div>
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=prithishmisra23&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prithishmisra23&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=prithishmisra23&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=prithishmisra23&theme=tokyo-night&hide_border=true" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=prithishmisra23&theme=tokyonight&no-frame=true&row=1&column=6" />
+
+</div>
+
+---
+
+## 📌 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/prithishmisra23/stelsion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=prithishmisra23&repo=stelsion&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/prithishmisra23/Footheroes-Website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=prithishmisra23&repo=Footheroes-Website&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/prithishmisra23/EchoFrame"><img src="https://github-readme-stats.vercel.app/api/pin/?username=prithishmisra23&repo=EchoFrame&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/prithishmisra23/techtonics-events"><img src="https://github-readme-stats.vercel.app/api/pin/?username=prithishmisra23&repo=techtonics-events&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/prithishmisra23/NearLink"><img src="https://github-readme-stats.vercel.app/api/pin/?username=prithishmisra23&repo=NearLink&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/prithishmisra23/eloktantra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=prithishmisra23&repo=eloktantra&theme=tokyonight&hide_border=true" /></a>
+
+</div>
+
 ---
 
 ## 🤝 Open To
